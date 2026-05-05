@@ -1,0 +1,58 @@
+{
+  "softs": [
+    {
+      "id": "domain_extractor",
+      "name": "Domain Extractor Pro",
+      "description": "Filter and sort databases by domain",
+      "icon": "🧩",
+      "version": "2.0.0",
+      "premium": false,
+      "category": "utils"
+    },
+    {
+      "id": "combo_cleaner",
+      "name": "Combo Cleaner",
+      "description": "Clean and validate combos",
+      "icon": "🧹",
+      "version": "1.2.0",
+      "premium": false,
+      "category": "utils"
+    },
+    {
+      "id": "smtp_grabber",
+      "name": "SMTP Grabber Pro",
+      "description": "Extract SMTP from combos and Laravel .env",
+      "icon": "📧",
+      "version": "2.0.0",
+      "premium": false,
+      "category": "smtp"
+    },
+    {
+      "id": "uber_checker",
+      "name": "Uber Checker",
+      "description": "Check Uber accounts (email:pass → sid)",
+      "icon": "🚗",
+      "version": "2.0.0",
+      "premium": true,
+      "category": "checkers"
+    },
+    {
+      "id": "cpanel_checker",
+      "name": "Cpanel Checker",
+      "description": "Check Cpanel accounts",
+      "icon": "🌐",
+      "version": "1.5.0",
+      "premium": false,
+      "category": "cpanel"
+    }
+  ],
+  "categories": [
+    { "id": "utils", "name": "🛠️ Утилиты", "icon": "🛠️" },
+    { "id": "smtp", "name": "📧 SMTP", "icon": "📧" },
+    { "id": "checkers", "name": "🔍 Чекеры", "icon": "🔍" },
+    { "id": "cpanel", "name": "🌐 Cpanel", "icon": "🌐" },
+    { "id": "bases", "name": "📦 Базы", "icon": "📦" },
+    { "id": "premium", "name": "💎 Premium", "icon": "💎" },
+    { "id": "settings", "name": "⚙️ Настройки", "icon": "⚙️" }
+  ]
+}
